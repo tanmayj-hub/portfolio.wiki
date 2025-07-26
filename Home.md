@@ -1,50 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># 🌐 Personal Cloud + AI Portfolio
-
-Welcome to the docs for my **Cloud + DevOps + AI Portfolio**—a static site hosted on **AWS S3 + CloudFront** with HTTPS and fully automated CI/CD via **GitHub Actions (OIDC)**.
-
----
-
-## 🔥 Overview
-
-| Feature | Details |
-|---------|---------|
-| **Custom domain** | `cloudwithtanmay.com` |
-| **Hosting** | Private S3 bucket (static-site hosting disabled) |
-| **CDN / TLS** | CloudFront + ACM certificate (us-east-1) |
-| **CI/CD** | GitHub Actions authenticated through an IAM OIDC role (no long-lived keys) |
-| **Frontend** | React + SCSS (DeveloperFolio fork) |
-| **UX** | Responsive design, Lucide-icon dark-mode toggle |
-
----
-
-## 🚀 Tech Stack
-
-| Area           | Tool / Service            |
-|----------------|---------------------------|
-| **Frontend**   | React 18, SCSS            |
-| **Build**      | Node 20 LTS + npm         |
-| **Hosting**    | AWS S3 (private)          |
-| **CDN**        | AWS CloudFront            |
-| **Certificate**| AWS ACM (us-east-1)       |
-| **DNS**        | AWS Route 53              |
-| **CI/CD**      | GitHub Actions + OIDC     |
-| **Automation** | `cloudfront:create-invalidation` |
-
----
-
-## 🛠️ Deployment Architecture
-
-```text
-GitHub (main branch)
-        │
-        ▼
-GitHub Actions (OIDC-backed IAM role)
-        │
-        ├── Build React app
-        ├── Sync build/ → S3 bucket
-        └── Invalidate CloudFront cache
 </code></pre>
 <hr>
 <h2>📦 Phase-by-Phase Setup</h2>
@@ -149,7 +102,7 @@ GitHub / LinkedIn : <strong>@tanmayj-hub</strong></p>
 </html>````markdown
 # 🌐 Personal Cloud + AI Portfolio
 
-Welcome to the docs for my **Cloud + AI Portfolio**—a static site hosted on **AWS S3 + CloudFront** with HTTPS and fully automated CI/CD via **GitHub Actions (OIDC)**.
+Welcome to the docs for my **Cloud + DevOps + AI Portfolio**—a static site hosted on **AWS S3 + CloudFront** with HTTPS and fully automated CI/CD via **GitHub Actions (OIDC)**.
 
 ---
 
