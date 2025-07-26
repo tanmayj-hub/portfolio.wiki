@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># 🌐 Personal Cloud + AI Portfolio
 
-Welcome to the docs for my **Cloud + AI Portfolio**—a static site hosted on **AWS S3 + CloudFront** with HTTPS and fully automated CI/CD via **GitHub Actions (OIDC)**.
+Welcome to the docs for my **Cloud + DevOps + AI Portfolio**—a static site hosted on **AWS S3 + CloudFront** with HTTPS and fully automated CI/CD via **GitHub Actions (OIDC)**.
 
 ---
 
@@ -192,7 +192,7 @@ GitHub Actions (OIDC-backed IAM role)
         ├── Build React app
         ├── Sync build/ → S3 bucket
         └── Invalidate CloudFront cache
-````
+```
 
 ---
 
